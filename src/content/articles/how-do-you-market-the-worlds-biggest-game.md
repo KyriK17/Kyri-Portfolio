@@ -12,7 +12,7 @@ tags:
   - Marketing
   - Rockstar
 image: /uploads/gta-vi-promo.jpg
-imageAlt: A GTA VI pop-up display with a pastel blue Ferrari Testarossa in front of a giant palm-tree “VI” logo
+imageAlt: The GTA VI pop-up display - Oxford Street, London
 featured: true
 ---
 Grand Theft Auto VI is estimated to have cost over $1 billion. The world’s most highly anticipated game broke the world record for pre-release sales surpassing 32.5 million copies.  In response to the game’s pending launch, avid fans took scheduled time off work, with a reported 32% global increase in leave requests on launch day, according to The Guardian, whilst schools tried to warn against a resurgence of  ‘GTA flu’, a phrase borne out of the onslaught of absences upon the release of GTA V in 2013.
