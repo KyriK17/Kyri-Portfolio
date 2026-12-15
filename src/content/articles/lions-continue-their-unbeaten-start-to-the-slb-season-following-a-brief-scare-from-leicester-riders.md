@@ -11,7 +11,7 @@ tags:
   - SLB
   - Lions
 image: /uploads/file44.jpg
-featured: true
+featured: false
 ---
 Following their intense game against Šiauliai in the EuroCup midweek, in which they fell short by a narrow margin of merely 3 points, London Lions put in a solid performance in the first two quarters against Leicester Riders extending their flawless start in the SLB season to 5. 
 

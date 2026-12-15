@@ -9,7 +9,7 @@ tags:
   - Lions
   - London
 image: /uploads/photo-06-10-2026-20-10-462.jpg
-featured: true
+featured: false
 ---
 The result in Lithuania seems to be a blur after such a dominant display from the London Lions on Tuesday the 6th of October against Laguna Tenerife. The Lions won by a twelve-point margin as the final buzzer sounded with the score at 89 – 77. 
 
