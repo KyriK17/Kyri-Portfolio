@@ -3,7 +3,7 @@ title: How do you market the world’s biggest game?
 draft: false
 date: 2026-12-15
 author: Kyri Kyriacou
-category: Business
+category: Media
 tags:
   - Business
   - Media
